@@ -1,0 +1,52 @@
+{
+  "units": 25,
+  "quarterly_average": {
+    "APURIMAC": 4.292,
+    "AREQUIPA": 4.083,
+    "LA LIBERTAD": 3.542,
+    "ANCASH": 3.167,
+    "CAJAMARCA": 3.083,
+    "CUSCO": 2.625,
+    "LIMA PROVINCIAS": 2.583,
+    "MADRE DE DIOS": 2.458,
+    "PUNO": 2.333,
+    "JUNIN": 2.0,
+    "AYACUCHO": 1.667,
+    "HUANUCO": 1.333,
+    "PIURA": 1.167,
+    "LORETO": 0.917,
+    "ICA": 0.917,
+    "HUANCAVELICA": 0.875,
+    "PASCO": 0.833,
+    "MOQUEGUA": 0.667,
+    "AMAZONAS": 0.583,
+    "SAN MARTIN": 0.542,
+    "TACNA": 0.5,
+    "LAMBAYEQUE": 0.458,
+    "CALLAO": 0.375,
+    "UCAYALI": 0.208,
+    "TUMBES": 0.125
+  },
+  "jenks_breaks": [
+    1.667
+  ],
+  "gini": 0.418,
+  "selected": [
+    "APURIMAC",
+    "AREQUIPA",
+    "LA LIBERTAD",
+    "ANCASH",
+    "CAJAMARCA",
+    "CUSCO",
+    "LIMA PROVINCIAS",
+    "MADRE DE DIOS",
+    "PUNO",
+    "JUNIN"
+  ],
+  "zero_quarter_share_selected": 0.117,
+  "zero_quarter_share_rest": 0.539,
+  "mann_whitney_p": 3.575737217674046e-05,
+  "closure_selected": 0.2404,
+  "closure_rest": 0.2284,
+  "closure_chi2_p": 0.782
+}

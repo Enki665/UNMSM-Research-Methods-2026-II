@@ -1,0 +1,53 @@
+{
+  "complaints_total": 17263,
+  "complaints_mining": 1932,
+  "mining_share": 0.1119,
+  "mining_by_year": {
+    "2019": 269,
+    "2020": 222,
+    "2021": 278,
+    "2022": 354,
+    "2023": 367,
+    "2024": 442
+  },
+  "mining_growth_first_last_year": 0.6431,
+  "mining_competence_share": {
+    "INDIRECTA": 0.5388,
+    "MIXTA": 0.3075,
+    "DIRECTA": 0.1537
+  },
+  "all_competence_share": {
+    "INDIRECTA": 0.6011,
+    "DIRECTA": 0.296,
+    "MIXTA": 0.1029
+  },
+  "mining_closure_by_competence": {
+    "DIRECTA": 0.4071,
+    "INDIRECTA": 0.2346,
+    "MIXTA": 0.3663
+  },
+  "components_mining": {
+    "AGUA": 0.5626,
+    "EFLUENTES": 0.5512,
+    "SUELO": 0.5373
+  },
+  "components_all": {
+    "AGUA": 0.2078,
+    "EFLUENTES": 0.2239,
+    "SUELO": 0.3722
+  },
+  "mining_by_month": {
+    "1": 146,
+    "2": 142,
+    "3": 157,
+    "4": 112,
+    "5": 136,
+    "6": 146,
+    "7": 145,
+    "8": 174,
+    "9": 207,
+    "10": 195,
+    "11": 201,
+    "12": 171
+  }
+}

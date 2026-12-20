@@ -1,0 +1,11 @@
+{
+  "experiment": "run_001",
+  "timestamp_utc": "2026-12-20T08:36:41Z",
+  "data_sha256": "b438cf8c2efb3829ee7b6a87c9dd17eabeaff6620192407496674bb2843de9e3",
+  "seed": 2026,
+  "git_commit": "085d135",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit_learn": "1.9.1"
+}

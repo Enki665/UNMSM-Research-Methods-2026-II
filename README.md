@@ -4,21 +4,28 @@ Métodos de Investigación e Integridad Científica en Inteligencia Artificial y
 
 **Doctorando:** Edgar Aldair Quispe Huaman
 
-**Tesis:** Gemelo digital multiagente para el monitoreo de la condición de equipos de extracción subterránea en empresas mineras peruanas, 2018–2025.
+**Tesis:** Sistema multiagente de inteligencia artificial para la mejora de la gestión de denuncias ambientales mineras en el Perú, 2026–2027.
 
-*A multi-agent digital twin for condition monitoring of underground extraction equipment in Peruvian mining companies, 2018–2025.*
+*AI multi-agent system to improve the management of mining environmental complaints in Peru, 2026–2027.*
+
+> **Cambio de tema (diciembre de 2026).** El tema anterior (gemelo digital multiagente para equipos de extracción subterránea) se reemplazó porque la beca Erasmus+ para la estancia doctoral en la Universidad de Murcia exige esta línea de investigación. Sus entregables se conservan en [archive/2026-10_digital_twin](archive/).
 
 ## Contenido
 
 | Carpeta | Descripción |
 |---|---|
-| [01_Paradigm_Justification](01_Paradigm_Justification/) | Declaración de justificación del paradigma: Design Science como paradigma rector y experimentación positivista como ciclo de rigor. |
-| [02_Method_Fit_Matrix](02_Method_Fit_Matrix/) | Matriz de ajuste de método (E.D.F.C.V.) que compara Design Science, estudio de simulación y estudio de caso, con regla de eliminación y método ganador. |
-| [03_Research_Protocol](03_Research_Protocol/) | Esquema del protocolo de investigación v0.1 con sus diez componentes y el resultado del piloto. |
-| [04_Literature_Review_PRISMA](04_Literature_Review_PRISMA/) | Protocolo de revisión sistemática PRISMA 2020 sobre gemelos digitales y agentes de IA para equipos mineros, corrida preliminar de búsqueda con registro auditable y análisis de brechas. |
-| [05_Reproducible_ML_Pipeline](05_Reproducible_ML_Pipeline/) | Simulador de flota subterránea, agentes del gemelo digital y análisis estadístico pareado, con resultados del piloto. |
-| [06_Reproducibility_Audit_and_Best_Practices](06_Reproducibility_Audit_and_Best_Practices/) | Auditoría de reproducibilidad de un artículo de referencia en vida útil remanente y buenas prácticas aplicadas al pipeline propio. |
-| [07_ModelCard_Datasheet_Scorecard](07_ModelCard_Datasheet_Scorecard/) | Model Card de los agentes, Datasheet de la telemetría sintética y scorecard de reproducibilidad e IA responsable. |
+| [01_Paradigm_Justification](01_Paradigm_Justification/) | Design Science como paradigma rector y experimentación positivista como ciclo de rigor. |
+| [02_Method_Fit_Matrix](02_Method_Fit_Matrix/) | Matriz E.D.F.C.V.: Design Science (4.25) frente a un estudio observacional del SINADA (3.75); el estudio de caso queda eliminado. |
+| [03_Research_Protocol](03_Research_Protocol/) | Protocolo v1.0: hipótesis, artefacto, diseño de evaluación, muestra, análisis y ética. |
+| [04_Literature_Review_PRISMA](04_Literature_Review_PRISMA/) | Protocolo PRISMA 2020, cadena de búsqueda, conjunto semilla y análisis de brechas. |
+| [05_Reproducible_ML_Pipeline](05_Reproducible_ML_Pipeline/) | Pipeline de los agentes sobre los datos abiertos del SINADA y resultados de la corrida 001. |
+| [06_Reproducibility_Audit_and_Best_Practices](06_Reproducibility_Audit_and_Best_Practices/) | Auditoría de Magesh et al. (2025) y buenas prácticas aplicadas al pipeline propio. |
+| [07_ModelCard_Datasheet_Scorecard](07_ModelCard_Datasheet_Scorecard/) | Model Card del agente de competencia v0, Datasheet de los datos y scorecard. |
+| [archive](archive/) | Entregables del tema anterior. |
+
+## Corrida 001 en una línea
+
+Con los datos abiertos del SINADA (1,932 denuncias mineras, 2019–2024), el agente de competencia v0 alcanza un macro-F1 de 0.584 frente a 0.233 de la línea base mayoritaria y, con un umbral de abstención de 0.7, responde el 40% de los casos con 79% de exactitud. Detalle y limitaciones en [05_Reproducible_ML_Pipeline](05_Reproducible_ML_Pipeline/).
 
 ## Declaración de uso de IA
 

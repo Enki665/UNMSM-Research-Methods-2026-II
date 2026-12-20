@@ -1,0 +1,92 @@
+{
+  "competence_agent_v0": {
+    "n_labelled": 1932,
+    "class_share": {
+      "INDIRECTA": 0.5388,
+      "MIXTA": 0.3075,
+      "DIRECTA": 0.1537
+    },
+    "accuracy": {
+      "mean": 0.6615,
+      "sd": 0.0209,
+      "p2.5": 0.6269,
+      "p97.5": 0.6979
+    },
+    "macro_f1": {
+      "mean": 0.5837,
+      "sd": 0.0229,
+      "p2.5": 0.549,
+      "p97.5": 0.6224
+    },
+    "majority_baseline_accuracy": {
+      "mean": 0.5388,
+      "sd": 0.0015,
+      "p2.5": 0.5375,
+      "p97.5": 0.5415
+    },
+    "majority_baseline_macro_f1": {
+      "mean": 0.2334,
+      "sd": 0.0004,
+      "p2.5": 0.2331,
+      "p97.5": 0.2342
+    },
+    "risk_coverage": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6615
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.8783,
+        "selective_accuracy": 0.6885
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.6318,
+        "selective_accuracy": 0.7428
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.402,
+        "selective_accuracy": 0.7941
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.1945,
+        "selective_accuracy": 0.8635
+      }
+    ],
+    "confusion_matrix_oof_repeat0_threshold": {
+      "labels": [
+        "DIRECTA",
+        "INDIRECTA",
+        "MIXTA"
+      ],
+      "matrix": [
+        [
+          60,
+          141,
+          31
+        ],
+        [
+          28,
+          772,
+          136
+        ],
+        [
+          23,
+          164,
+          334
+        ]
+      ]
+    }
+  },
+  "dry_run": {
+    "cases": 1932,
+    "abstentions": 243,
+    "high_priority": 1648,
+    "followup_alerts": 994,
+    "all_pending_human_validation": true
+  }
+}

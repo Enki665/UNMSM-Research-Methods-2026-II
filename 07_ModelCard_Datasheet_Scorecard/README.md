@@ -1,3 +1,3 @@
 # 07_ModelCard_Datasheet_Scorecard
 
-Documentación responsable (Sesión 7): Model Card de los agentes del gemelo digital, Datasheet de la telemetría sintética y scorecard de reproducibilidad e IA responsable.
+Model Card del agente de competencia v0, Datasheet del corte de datos abiertos del SINADA y scorecard de reproducibilidad e IA responsable tras la corrida 001.

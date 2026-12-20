@@ -1,0 +1,36 @@
+# Run 001 — first end-to-end run of the multi-agent pipeline on SINADA open data
+experiment: run_001
+seed: 2026
+
+data:
+  path: data/raw/Denuncias_SINADA.xlsx
+  sheet: BASE DE DATOS
+  sha256: b438cf8c2efb3829ee7b6a87c9dd17eabeaff6620192407496674bb2843de9e3
+  first_year: 2019
+  last_year: 2024          # 2025 records in the snapshot have no attributes
+  snapshot_date: "2025-02-28"
+  sector: MINERIA
+
+selection:                 # sample of regional governments (GORE) for the field pilot
+  competence_for_volume: INDIRECTA
+  first_quarter: 2019Q1
+  last_quarter: 2024Q4
+  exclude_units: ["LIMA METROPOLITANA"]   # not one of the 25 regional governments
+  jenks_classes: 2
+
+competence_agent:          # v0: structured fields only (no complaint text in open data)
+  features_categorical: ["DEPARTAMENTO", "MEDIO_RECEPCION"]
+  features_binary: ["AGUA", "AIRE", "SUELO", "FAUNA", "FLORA", "POBLACION", "EFLUENTES",
+                    "RESIDUOS SOLIDOS", "GASES/HUMO", "MATERIAL PARTICULADO", "TALA",
+                    "RADIACION NO IONIZANTE", "FUENTE VISUAL", "FUENTE SONORA"]
+  features_numeric: ["year"]
+  cv_folds: 5
+  cv_repeats: 5
+  abstention_thresholds: [0.0, 0.5, 0.6, 0.7, 0.8]
+  dry_run_threshold: 0.5
+
+attention_agent:
+  sensitive_components: ["AGUA", "EFLUENTES", "SUELO"]
+
+followup_agent:
+  stalled_after_days: 180  # configurable review flag, not a legal deadline

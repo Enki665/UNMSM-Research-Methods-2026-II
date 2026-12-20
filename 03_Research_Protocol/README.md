@@ -1,3 +1,3 @@
 # 03_Research_Protocol
 
-Esquema del protocolo de investigación v0.1 (Sesión 3): título, resumen, problema, revisión de literatura, preguntas e hipótesis, metodología, ética, resultados esperados, cronograma y bibliografía.
+Protocolo de investigación v1.0: problema, pregunta e hipótesis, artefacto, diseño de evaluación (benchmark, casos estandarizados y piloto escalonado), muestra, análisis, resultado de la corrida 001 y ética. Resume el proyecto de tesis presentado en formato UNMSM.
