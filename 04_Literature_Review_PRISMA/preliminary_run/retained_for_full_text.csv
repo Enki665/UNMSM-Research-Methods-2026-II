@@ -58,3 +58,27 @@ Q2,ScienceDirect,DriveLegal: legally compliant driving via trustworthy hybrid RA
 Q2,ScienceDirect,Building regulation question-answering system using RAG with dual-stage fine-tuned LLM,2025.0,building-reg2025
 Q2,ScienceDirect,CoLE: A collaborative legal expert prompting framework for LLMs in law,2025.0,cole2025
 Q2,ScienceDirect,Retrieval-augmented generation for interpreting clinical laboratory regulations using LLMs,2025.0,raven2025
+Q3,ACM DL,The Distributive Effects of Risk Prediction in Environmental Compliance,2021.0,acm-3445873
+Q3,ACL Anthology,LegalLens NLI system: linking detected violations to legal cases,2024.0,nllp-2024-33
+Q3,ACL Anthology,LLM-driven pipeline for gaps in food safety enforcement,2025.0,justnlp-2025-6
+Q3,ACL Anthology,LegalLens shared task system: violation detection NER and NLI,2024.0,nllp-2024-28
+Q3,arXiv,WuYu-EnvLE-Bench: A Benchmark for Evaluating LLMs in Environmental Law Enforcement,2026.0,arxiv-2607.17745
+Q3,arXiv,Automated Call for Action: RAG-Based Environmental Law Enforcement Screening System,2026.0,arxiv-2611.30423
+Q3,arXiv,Risk-based regulation for all: The need and a method for a wide adoption,2022.0,arxiv-2204.03583
+Q3,ScienceDirect,Data-driven prediction model for pollution prevention deficiencies on ships,2024.0,ships-2024
+Q3,ScienceDirect,Probabilistic evaluation of enterprises fraudulent report in pollutant levels based on machine learning,2025.0,hw-fraud-2025
+Q4,IEEE Xplore,SALLMA: A Software Architecture for LLM-Based Multi-Agent Systems,2025.0,ieee-11029425
+Q4,IEEE Xplore,Expert Multi-Agent Conversational System Using RAG and Dynamic Text-to-SQL for Government Transparency,2025.0,ieee-11261658
+Q4,IEEE Xplore,LLM-Driven Smart City Management: Deploying Agentic AI Models with Autogen and CrewAI,2025.0,ieee-11320766
+Q4,ACM DL,An LLMs-based Multi-Agent Collaborative Framework for Intelligent Public Fund Allocation,2025.0,acm-3766943
+Q4,ACM DL,Enhancing Government Service Delivery: ACQAR and ChatGPT Integration in a Singapore Government Agency,2024.0,acm-3657130
+Q4,ACM DL,Human-in-the-loop AI in government: a case study,2020.0,acm-3377489
+Q4,ACM DL,Collaborative Enhancement Method of Knowledge Graph and LLM for Dispatch of Government Citizen Hotline,2025.0,acm-3773493
+Q4,arXiv,I Cant Believe Its Corrupt: Evaluating Corruption in Multi-Agent Governance Systems,2026.0,arxiv-2603.18894
+Q4,arXiv,Read and Ignore: What Self-Directed LLM Agents Do in Public Service Scenarios,2026.0,arxiv-2611.15460
+Q4,ScienceDirect,Transforming public administration workflows with multi-agent AI: A human-in-the-loop knowledge orchestration framework (CARE),2026.0,care-trento2026
+Q4,ScienceDirect,Agentic Information Architectures for Global Climate Governance: CAPAS,2026.0,capas2026
+Q4,ScienceDirect,Agentic AI for Government: From NLP-Enhanced Workflows to Autonomous Public Service Agents,2026.0,govin2026
+Q4,ScienceDirect,PublicAgent: Multi-agent design principles from an LLM-based open data analysis framework,2026.0,publicagent2026
+Q4,ScienceDirect,A Multi-Agent Approach for Context-Aware Tourism and Urban Mobility Guidance (LISBOA),2026.0,lisboa2026
+Q4,ScienceDirect,Agent-human multimodal interactive framework for inspection and maintenance of infrastructure fire safety,2026.0,qwenfire2026
