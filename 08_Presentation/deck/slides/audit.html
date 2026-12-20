@@ -1,0 +1,22 @@
+<section id="audit">
+<p class="eyebrow">C4 · Reproducibility audit</p>
+<h2>Audit of Magesh et al. (2025): legal RAG tools still hallucinate</h2>
+<p class="es" style="margin-bottom:28px;">Auditoría de Magesh et al. (2025): las herramientas jurídicas con RAG todavía alucinan</p>
+<div class="row" style="gap:24px;">
+<div class="col" style="gap:24px;">
+<div class="card in"><p class="tag">The paper</p><p style="font-size:28px;">First preregistered evaluation of commercial legal research tools with RAG. Each tool hallucinates in at least 17% of queries; the best answers 65% accurately.</p></div>
+<div class="card accent in d2"><p class="tag">My replication plan</p><p style="font-size:28px;">Same protocol on open-weight local models, fixed versions, temperature 0, 5 seeds, on Peruvian norms, two blind raters with κ.</p></div>
+</div>
+<div class="card in d1" style="flex:1.3;"><p class="tag" style="color:#9A3B2E;">Threats to reproducibility</p>
+<ul>
+<li style="font-size:28px;"><b>Closed products:</b> vendors update them, so results cannot be rerun.</li>
+<li style="font-size:28px;"><b>Manual labelling:</b> correctness is judged by people; agreement must be reported.</li>
+<li style="font-size:28px;"><b>Refusals:</b> incomplete answers change accuracy depending on how they are counted.</li>
+<li style="font-size:28px;"><b>Transfer:</b> US case law in English, not Peruvian norms in Spanish.</li>
+<li style="font-size:28px;"><b>Time stamp:</b> answers depend on the date the queries ran.</li>
+</ul></div>
+</div>
+<aside>EN: I audited Magesh and colleagues, 2025, in the Journal of Empirical Legal Studies, the closest reference to my competence agent. It is the first preregistered evaluation of commercial legal tools with RAG: each one hallucinates in at least 17 percent of queries. I found five threats. The tools are closed and vendors update them, so the results cannot be rerun. Correctness is judged manually, so agreement between raters matters. Refusals change accuracy depending on how they are counted. It covers US case law in English, not Peruvian norms in Spanish. And legal answers depend on the date of the query. I adopt its good practices, preregistration, a released query set and a hallucination typology, and I will rerun its protocol on open-weight local models with fixed versions and seeds.
+
+ES: Audité el artículo de Magesh y colegas, de 2025, en el Journal of Empirical Legal Studies, la referencia más cercana a mi agente de competencia. Es la primera evaluación preregistrada de herramientas jurídicas comerciales con RAG: cada una alucina en al menos el 17 % de las consultas. Encontré cinco amenazas. Las herramientas son cerradas y los proveedores las actualizan, así que los resultados no se pueden repetir. La corrección se juzga a mano, así que importa la concordancia entre evaluadores. Las negativas a responder cambian la exactitud según cómo se cuenten. Cubre jurisprudencia de Estados Unidos en inglés, no normas peruanas en español. Y las respuestas jurídicas dependen de la fecha de la consulta. Adopto sus buenas prácticas, preregistro, consultas publicadas y una tipología de alucinaciones, y repetiré su protocolo con modelos locales de pesos abiertos, con versiones y semillas fijas.</aside>
+</section>

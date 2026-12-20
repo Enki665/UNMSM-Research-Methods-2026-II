@@ -21,6 +21,7 @@ Métodos de Investigación e Integridad Científica en Inteligencia Artificial y
 | [05_Reproducible_ML_Pipeline](05_Reproducible_ML_Pipeline/) | Pipeline de los agentes sobre los datos abiertos del SINADA y resultados de la corrida 001. |
 | [06_Reproducibility_Audit_and_Best_Practices](06_Reproducibility_Audit_and_Best_Practices/) | Auditoría de Magesh et al. (2025) y buenas prácticas aplicadas al pipeline propio. |
 | [07_ModelCard_Datasheet_Scorecard](07_ModelCard_Datasheet_Scorecard/) | Model Card del agente de competencia v0, Datasheet de los datos y scorecard. |
+| [08_Presentation](08_Presentation/) | Presentación del midterm defense (9 diapositivas) y guion EN/ES de 10 minutos. |
 | [archive](archive/) | Entregables del tema anterior. |
 
 ## Corrida 001 en una línea
