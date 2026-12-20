@@ -41,7 +41,7 @@ Saavedra (2023); Assunção et al. (2023); Buntaine et al. (2024); Kong et al. (
 
 Identification (records, duplicates removed in Zotero) → screening of titles and abstracts (I1–I3) → full-text eligibility (E1–E4, two reviewers, disagreements resolved by discussion, κ reported) → inclusion. Included studies are coded by function, handling of the law in force, evaluation level (offline / field) and setting.
 
-**Counts per stage: next step.** They are reported once the search is executed; no counts are presented before that.
+**Counts per stage (preliminary run, 2026-12-20).** A first run of two queries on six databases (first 10 records per query and database) identified 120 records: IEEE Xplore 20, ACM DL 20, ACL Anthology 20, ScienceDirect 20, arXiv 20, SciELO 20. After removing 19 duplicates, 101 records were screened by title and abstract, 42 were excluded and 59 go to full-text eligibility (IEEE 14, ACM 15, ACL 11, ScienceDirect 14, arXiv 5, SciELO 0). Scopus and Web of Science are pending. The number of included studies is reported after the full-text stage. Log, counts and flow diagram: `preliminary_run/`.
 
 ## 7. Gaps the review must confirm
 

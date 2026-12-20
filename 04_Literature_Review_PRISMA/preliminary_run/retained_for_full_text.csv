@@ -1,0 +1,60 @@
+query_id,source,title,year,record_key
+Q1,IEEE Xplore,Automating Public Complaint Classification Through JakLapor Channel: A Case Study of Jakarta Indonesia,2022.0,ieee-9922346
+Q1,IEEE Xplore,Classifying Complaint Reports Using RNN and Handling Imbalanced Dataset,2022.0,ieee-9923998
+Q1,IEEE Xplore,Study on the Application of Machine Learning in Government Service: Take Consumer Protection Service as an Example,2018.0,ieee-8465040
+Q1,IEEE Xplore,NLP based Model for Classification of Complaints: Autonomous and Intelligent System,2022.0,ieee-9787456
+Q1,IEEE Xplore,AI Trained Civic Grievance Prioritization System for Smart Urban Management,2026.0,ieee-11483853
+Q1,ACM DL,A Multi-Label Classifier for Online Petition Systems,2024.0,acm-3657250
+Q1,ACM DL,An Integrated Approach to Classify Citizens' Appeals in Chinese,2024.0,acm-3702538
+Q1,ACM DL,STAR: Spatio-Temporal Taxonomy-Aware Tag Recommendation for Citizen Complaints,2019.0,acm-3357894
+Q1,ACM DL,EKLI-Attention: An integrated attention mechanism for classifying citizen requests in government-citizen interactions,2025.0,ipm-104237
+Q1,ACM DL,A BERT and TextCNN integration-based Method for Public Complaints and Proposals Text Classification,2024.0,acm-3704819
+Q1,ACM DL,Decision support grievance redressal system using sentence sentiment analysis,2020.0,acm-3428505
+Q1,ACM DL,A BERT-based Approach to Alleviate Civic Tech Tools Overcrowding: Taiwan's JOIN e-petition system,2024.0,acm-3657136
+Q1,ACM DL,Application of Machine Learning Methods for Classification of Appeals in the Field of Housing and Communal Inspection,2025.0,springer-hci-appeals
+Q1,ACL Anthology,Not Your Typical Government Tipline: LLM-Assisted Routing of Environmental Protection Agency Citizen Tips,2025.0,majumder2025
+Q1,ACL Anthology,Bridging Citizens and Public Services: Improving Service Association with RAG Labels,2026.0,silva2026
+Q1,ACL Anthology,Complaint Analysis and Classification for Economic and Food Safety,2019.0,filgueiras2019
+Q1,ACL Anthology,Pipeline mapping Thai public complaints to statute sections,2026.0,nllp-2026-13
+Q1,arXiv,AI Appeals Processor: A Deep Learning Approach to Automated Classification of Citizen Appeals in Government Services,2026.0,beskorovainyi2026
+Q1,arXiv,When Models Disagree: Rethinking LLM Evaluation for Public Comment Analysis,2026.0,arxiv-2605.29025
+Q1,ScienceDirect,An Intelligent Government Complaint Prediction Approach,2022.0,igcp2022
+Q1,ScienceDirect,Automatic classification of citizen requests for transportation using deep learning: Case study from Boston city,2021.0,boston2021
+Q1,ScienceDirect,A social sensing approach for everyday urban problem-handling with the 12345-complaint hotline data,2022.0,sanya2022
+Q1,ScienceDirect,Topic-sentiment analysis of citizen environmental complaints in China: Using a Stacking-BERT model,2024.0,stackingbert2024
+Q1,ScienceDirect,PecidRL: Petition expectation correction and identification based on deep reinforcement learning,2023.0,pecidrl2023
+Q1,ScienceDirect,A classification method for online consultation on civil disputes based on deep transfer learning with small datasets,2025.0,civil-disputes2025
+Q1,ScienceDirect,Predicting the agency of customer complaints with classification models (Procedia Computer Science),2019.0,procedia2019
+Q1,ScienceDirect,Explainability and fairness of RegTech for regulatory enforcement: Automated monitoring of consumer complaints,2022.0,regtech2022
+Q2,IEEE Xplore,Using Retrieval-Augmented Generation to Improve Access to Legal Documents,2026.0,ieee-11486375
+Q2,IEEE Xplore,Precedent Aware Legal Reasoning System for Turkish Jurisdiction with RAG Supported LLMs,2025.0,ieee-11267996
+Q2,IEEE Xplore,MultiRAG: A Fuzzy Logic-Driven Multi-Granularity Framework for Legal Document Generation,2025.0,ieee-11153112
+Q2,IEEE Xplore,Localized Open-Source LLM Aware RAG of Legal Documents: Indian Constitution and Penal Code,2025.0,ieee-10985396
+Q2,IEEE Xplore,Adapting Large Language Models to Vietnamese Law: Pretrained LLM Refinement vs RAG,2025.0,ieee-11063566
+Q2,IEEE Xplore,Legal Query RAG,2025.0,ieee-10887211
+Q2,IEEE Xplore,A Reusable Prompting Framework for Applying Large Language Models to Legal Tasks,2025.0,ieee-11328986
+Q2,IEEE Xplore,Evaluating RAG Chunking Strategy for Question Answering in Indonesian Law of The Sea,2025.0,ieee-11325153
+Q2,IEEE Xplore,Empirical Analysis of Text Segmentation for Statute-Level Retrieval in Regulatory RAG Pipelines,2026.0,ieee-11454314
+Q2,ACM DL,Bridging Legal Knowledge and AI: RAG with Vector Stores Knowledge Graphs and HNMF,2025.0,acm-3769215
+Q2,ACM DL,Capturing Legal Reasoning Paths from Facts to Law in Court Judgments using Knowledge Graphs,2025.0,acm-3771354
+Q2,ACM DL,Vietnamese Traffic Law Documents Query Application Based on LLMs and RAG,2026.0,acm-3805889
+Q2,ACM DL,A Reasoning-Focused Legal Retrieval Benchmark,2025.0,acm-3712219
+Q2,ACM DL,Research on Intelligent Legal Text Analysis and Case Recommendation Methods Based on NLP,2026.0,acm-3820951
+Q2,ACM DL,If You Give an LLM a Legal Practice Guide,2025.0,acm-3712220
+Q2,ACM DL,AI for Statutory Simplification: A Comprehensive State Legal Corpus and Labor Benchmark,2025.0,acm-3769256
+Q2,ACL Anthology,When the Correct Law Still Fails: A Diagnostic Benchmark for Law-in-Force Retrieval in Versioned Legal RAG,2026.0,yao2026
+Q2,ACL Anthology,CLaw: benchmark with historically versioned Chinese statutes,2025.0,claw2025
+Q2,ACL Anthology,KoLEG: editing legal knowledge with legislative amendments (Korean),2025.0,koleg2025
+Q2,ACL Anthology,RAG based Question Answering of Korean Laws,2025.0,fever-2025-7
+Q2,ACL Anthology,FourCorners: a unified temporal knowledge graph for Thai legal data,2026.0,fourcorners-industry2026
+Q2,ACL Anthology,FourCorners deployed platform with version-aware citations,2026.0,fourcorners-demo2026
+Q2,ACL Anthology,TimelyRAG: temporal distance in ranking for amended documents,2026.0,timelyrag2026
+Q2,arXiv,An Ontology-Driven Graph RAG for Legal Norms: A Structural Temporal and Deterministic Approach,2025.0,demartim2025
+Q2,arXiv,Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory QA,2026.0,arxiv-2605.23497
+Q2,arXiv,Temporal Misgrounding in Legal RAG: A Versioned-Corpus Benchmark for French Tax Law,2026.0,arxiv-2608.09393
+Q2,ScienceDirect,ClauseRoute: Risk-aware clause-guided routing for retrieval-augmented legal reasoning,2026.0,clauseroute2026
+Q2,ScienceDirect,Leverage Knowledge Graph and LLM for law article recommendation: Chinese criminal law,2026.0,clakg2026
+Q2,ScienceDirect,DriveLegal: legally compliant driving via trustworthy hybrid RAG LLMs,2026.0,drivelegal2026
+Q2,ScienceDirect,Building regulation question-answering system using RAG with dual-stage fine-tuned LLM,2025.0,building-reg2025
+Q2,ScienceDirect,CoLE: A collaborative legal expert prompting framework for LLMs in law,2025.0,cole2025
+Q2,ScienceDirect,Retrieval-augmented generation for interpreting clinical laboratory regulations using LLMs,2025.0,raven2025
